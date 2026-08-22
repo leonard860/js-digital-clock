@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Relógio Digital</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="clock-app">
+      <section class="clock-card" aria-labelledby="clock-title">
+        <div class="card-header">
+          <div>
+            <p class="label">Painel de tempo</p>
+            <h1 id="clock-title">Agora</h1>
+          </div>
+          <span class="live-status"><span class="status-dot"></span>Ao vivo</span>
+        </div>
+
+        <div class="time-wrap">
+          <span class="time-caption">Hora local</span>
+          <div id="time" class="time" aria-live="polite">--:--:--</div>
+        </div>
+        <div id="date" class="date">--/--/----</div>
+
+        <div class="location-box">
+          <div class="location-heading">
+            <span class="location-pin" aria-hidden="true">+</span>
+            <span class="location-title">Sua localização</span>
+          </div>
+          <div id="location" class="location" aria-live="polite">Carregando localização...</div>
+          <div id="coordinates" class="coordinates">--, --</div>
+        </div>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
